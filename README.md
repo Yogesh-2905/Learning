@@ -1,4 +1,5 @@
 # Learning Plan for 4 weeks
+https://github.com/nandhini01902/booking_agent
 
 Concentrated on -  Applied AI + RAG and Abstractive Summarization of Medical / Clinical Documents.
 - Instructions : 
